@@ -1,15 +1,15 @@
 {
   "response": [
     {
-      "download": "https://pixeldrain.com/api/file/NmdXiMkR?download",
-      "filename": "EvolutionX-17.0-20261128-m31-12.4-GMS.zip",
-      "sha256": "b0693aa911fb9347c06a84b3a30bada06e1931639ccaf4c9e678eb90c102cca4",
-      "size": 2852836065,
-      "timestamp": "1796173266",
+      "download": "https://pixeldrain.com/api/file/zEXYFkFK?download",
+      "filename": "EvolutionX-17.0-20261203-m31-GMS.zip",
+      "sha256": "ca75ce716aab2e012a4a3eab07914675da8fa3b79f6961562f686cbe87937378",
+      "size": 2852860549,
+      "timestamp": "1796237415",
       "version": "12.4",
       "buildtype": "GMS",
       "maintainer": "omegas-super",
-      "os_patch_level": "2026-11-01",
+      "os_patch_level": "2026-12-01",
       "os_sdk_level": 37
     }
   ]
